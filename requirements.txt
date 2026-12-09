@@ -1,0 +1,11 @@
+cffi==2.1.1
+cryptography==50.0.2
+dilithium-py==1.5.1
+kyber-py==1.2.0
+liboqs-python==0.16.0.2
+numpy==1.26.4
+pycparser==3.0
+pycryptodome==3.23.0
+pywin32==312
+tomli==2.5.0
+typing_extensions==4.16.0
